@@ -1,0 +1,56 @@
+/* 
+   Mengatur warna latar belakang utama dan font seluruh halaman
+*/
+body {
+    background-color: #eaf3ff; /* biru pastel lembut */
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+/* 
+   Container utama agar konten berada di tengah 
+*/
+.container {
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+}
+
+/* 
+   Judul besar di setiap halaman seperti "Menu Sushi" / "Keranjang"
+*/
+.judul {
+    text-align: center;
+    background-color: #cfe1ff;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* 
+   Membuat layout 3 kolom untuk halaman home (sidebar-kiri, konten, sidebar-kanan)
+*/
+.main {
+    display: flex;
+    gap: 15px; /* jarak antar kolom */
+}
+
+/* 
+   Style untuk menu kiri dan menu kanan agar berbentuk kotak biru pastel
+*/
+.sidebar, .sidebar-kanan {
+    width: 20%;
+    background: #e0ecff;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+/* 
+   Style untuk semua link menu di sidebar kiri & kanan
+*/
+.sidebar a, .sidebar-kanan a {
+    display: block;
+    padding: 10px;
+    background: white;
+    margin: 5px 0;
